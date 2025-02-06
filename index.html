@@ -1,0 +1,42 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GPS Trail Simulator</title>
+    <!-- Leaflet CSS from CDN -->
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css"
+      integrity="sha512-xodZBntMZQYV8IBMBFh5Zk6J3KXIcTsZoI5A1s9LrAgi0dzdj6gReTvu1zMot7KGK7X1h+g7Skv0CPthe2g8JQ=="
+      crossorigin=""
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Fullscreen Map Container -->
+    <div id="map"></div>
+
+    <!-- Controls Overlay -->
+    <div id="controls">
+      <button id="newTrailButton">New Trail</button>
+      <button id="takeImageButton">Take Image</button>
+    </div>
+
+    <!-- Modal for Image Preview -->
+    <div id="imageModal" class="modal">
+      <div class="modal-content">
+        <span class="close" id="modalClose">&times;</span>
+        <img id="modalImage" src="" alt="Trail Image" />
+      </div>
+    </div>
+
+    <!-- Leaflet JS from CDN -->
+    <script
+      src="https://unpkg.com/leaflet@1.7.1/dist/leaflet.js"
+      integrity="sha512-gZwIG9x3wUXgL4h+g0s3nYp0vy1Qqf2X6b7d8W3f2N1fbr9CpSDFsFqvxh7Q0TGmAv8zLpiG8XkSk8JbZ+5Feg=="
+      crossorigin=""
+    ></script>
+    <script src="script.js"></script>
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4c6229722a6346bc8eb5cb0e5eae5d41","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
