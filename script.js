@@ -8,9 +8,16 @@ let trails = []; // Array of stored trails loaded from localStorage
 let currentLat = 0,
   currentLng = 0;
 
-document.addEventListener("DOMContentLoaded", init);
+// Use window load event to ensure all deferred scripts (including Leaflet) are loaded before init
+window.addEventListener("load", init);
 
 function init() {
+  if (typeof L === "undefined") {
+    console.error("Leaflet library not loaded.");
+    alert("Error: Leaflet library is not loaded. Please check your connection.");
+    return;
+  }
+
   // Initialize the map centered with a default view
   map = L.map("map").setView([0, 0], 2);
   L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
