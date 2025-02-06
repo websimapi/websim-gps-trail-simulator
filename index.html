@@ -11,6 +11,14 @@
       crossorigin=""
     />
     <link rel="stylesheet" href="style.css" />
+    <!-- Load Leaflet JS & our script with 'defer' to ensure proper load order -->
+    <script
+      src="https://unpkg.com/leaflet@1.7.1/dist/leaflet.js"
+      integrity="sha512-gZwIG9x3wUXgL4h+g0s3nYp0vy1Qqf2X6b7d8W3f2N1fbr9CpSDFsFqvxh7Q0TGmAv8zLpiG8XkSk8JbZ+5Feg=="
+      crossorigin=""
+      defer
+    ></script>
+    <script src="script.js" defer></script>
   </head>
   <body>
     <!-- Fullscreen Map Container -->
@@ -29,14 +37,6 @@
         <img id="modalImage" src="" alt="Trail Image" />
       </div>
     </div>
-
-    <!-- Leaflet JS from CDN -->
-    <script
-      src="https://unpkg.com/leaflet@1.7.1/dist/leaflet.js"
-      integrity="sha512-gZwIG9x3wUXgL4h+g0s3nYp0vy1Qqf2X6b7d8W3f2N1fbr9CpSDFsFqvxh7Q0TGmAv8zLpiG8XkSk8JbZ+5Feg=="
-      crossorigin=""
-    ></script>
-    <script src="script.js"></script>
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4c6229722a6346bc8eb5cb0e5eae5d41","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
 </body>
 </html>
